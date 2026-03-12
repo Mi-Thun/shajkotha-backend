@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.db
+# Secrets — do NOT commit real .env
+.env
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+media/
+.DS_Store
+.idea/
+.vscode/
+# Django
+*.migrations/
+# OS
+Thumbs.db
